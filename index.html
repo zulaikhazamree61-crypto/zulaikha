@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>This is my First Form</title>
+</head>
+
+<body>
+
+<form action="display_form.php" method="post">
+<table border="0" cellspacing="0">
+
+<tr>
+	<td>First Name</td>
+	<td>-</td>
+	<td><input type="text" name="fname"  size="20"></td>
+</tr>
+
+<tr>
+	<td>Last Name</td>
+	<td>-</td>
+	<td><input type="text" name="lname" size="20"></td>
+</tr>
+
+<tr>
+	<td>Password</td>
+	<td>-</td>
+	<td><input type="password" name="pass" size="20"></td>
+</tr>
+
+<tr>
+	<td>Favourite Colors</td>
+	<td>&nbsp;</td>
+	<td>
+		<input type="checkbox" name="color" value="Hijau"> Hijau
+		<input type="checkbox" name="color" value="Biru"> Biru
+		<input type="checkbox" name="color" value="Kuning"> Kuning
+	</td>
+</tr>
+
+<tr>
+	<td>Gender</td>
+	<td>&nbsp;</td>
+	<td>
+		<input type="radio" name="gender" value="Female">Female
+		<input type="radio" name="gender" value="Male">Male
+	</td>
+</tr>
+
+<tr>
+	<td>State</td>
+	<td>-</td>
+	<td>
+		<select name="state">
+			<option value="Kedah">Kedah</option>
+			<option value="Kelantan">Kelantan</option>
+			<option value="Melaka">Melaka</option>
+			<option value="Pahang">Pahang</option>
+		</select>
+	</td>
+</tr>
+
+<tr>
+	<td>Additional Info</td>
+	<td>&nbsp;</td>
+	<td>
+		<textarea name="info" cols=35 rows=5>(Write your comment here)</textarea>
+	</td>
+</tr>
+
+<tr>
+	<td colspan="3" align="center">
+		<input type="submit" value="Submit">
+		<input type="reset" value="Reset">
+	</td>
+</tr>
+</table>
+	
+</form>
+
+
+
+</body>
+</html>
